@@ -9,6 +9,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
 
+</div>
+
 **Real-time AI chat backend powered by Groq (qwen/qwen3.8-27b) with FAQ-grounded responses, PostgreSQL persistence, and Socket.IO messaging.**
 
 - **Live App:** `https://ultron.appwrite.network`
@@ -16,7 +18,6 @@
 - **Frontend Repo:** `https://github.com/MohdAyaanAnsari/Ultron_Frontend`
 - **Backend Repo:** `https://github.com/MohdAyaanAnsari/Ultron_Backend`
 
-</div>
 
 ---
 
