@@ -43,7 +43,7 @@ Real-time AI chat server built with Express and Socket.IO using Groq's qwen/qwen
 ## Features
 
 - **Real-time messaging:** Socket.IO WebSocket transport.
-- **AI responses:** Groq `llama-3.1-8b-instant`.
+- **AI responses:** Groq `qwen/qwen3.8-27b`.
 - **FAQ grounding:** Structured PostgreSQL knowledge base as primary source of truth.
 - **Session persistence:** Chats and messages stored in PostgreSQL.
 - **FAQ caching:** In-memory cache with 1-hour TTL.
@@ -101,8 +101,8 @@ Ultron_Backend/
 ### Installation
 
 ```bash
-git clone https://github.com/MohdAyaanAnsari/YOUR_BACKEND_REPO_HERE.git
-cd YOUR_BACKEND_REPO_HERE
+git clone https://github.com/MohdAyaanAnsari/Ultron_Backend.git
+cd Ultron_Backend
 npm install
 ```
 
